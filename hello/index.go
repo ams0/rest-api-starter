@@ -57,6 +57,22 @@ const landingPage = `<!DOCTYPE html>
   <p class="desc">Returns a personalized greeting.</p>
   <pre><code>curl {{baseUrl}}/hello/World</code></pre>
 
+  <div class="endpoint">
+    <span class="method get">GET</span>
+    <span class="path">/status</span>
+    <code>hello.Status</code>
+  </div>
+  <p class="desc">Returns the current status and uptime of the service.</p>
+  <pre><code>curl {{baseUrl}}/status</code></pre>
+
+  <div class="endpoint">
+    <span class="method get">GET</span>
+    <span class="path">/healthz</span>
+    <code>hello.Healthz</code>
+  </div>
+  <p class="desc">Returns the health of the service.</p>
+  <pre><code>curl {{baseUrl}}/healthz</code></pre>
+
   <h2>Next steps</h2>
   <p>Check out these topics to keep building:</p>
   <p>
