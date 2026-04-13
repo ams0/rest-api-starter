@@ -5,6 +5,8 @@ import (
 	"time"
 )
 
+// startTime records when the service started. It is written once in init()
+// before any goroutines are created, so no synchronization is needed.
 var startTime time.Time
 
 func init() {
